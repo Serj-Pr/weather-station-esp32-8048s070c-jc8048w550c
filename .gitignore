@@ -1,0 +1,14 @@
+.DS_Store
+.pio/
+.vscode/
+src/ui/.eez-project-build
+*.log
+*.bin
+*.elf
+*.map
+workspace.code-workspace
+autosave/
+backup/
+SquareLine_Project.sll
+Themes.slt
+SquareLine_Project_events.py
